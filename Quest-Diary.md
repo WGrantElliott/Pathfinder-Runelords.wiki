@@ -1,4 +1,4 @@
-## **Session One: Swallowtail Festival**
+# **Session One: Swallowtail Festival**
 Our heroes begin their tale in the town of Sandpoint during the lively Swallowtail Festival. The party consists of:
 
 Hazel, daughter of a local baker
