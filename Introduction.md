@@ -1,1 +1,1 @@
-This is a collection of the documents we've been provided as well as the summaries of each session. The 
+This is a collection of the documents we've been provided as well as the summaries of each session. The Pathfinder Campaign Runelords Wiki Page contains all the pages in one place which makes it really easy to do a ctrl+f to find something specific. If you just want to look at one of the other pages (Nualia's Journal, Sandpoint at A glance, etc.) you can click on the hyperlink in the sidebar to the right.
