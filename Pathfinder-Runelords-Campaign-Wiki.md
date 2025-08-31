@@ -1,6 +1,6 @@
 # A Collection of the Sandpoint Documents and Information to Search On
 This is a collection of the documents we've been provided as well as the summaries of each session.
-## ## Quest Diary
+## ``Quest Diary
 ### **Session One: Swallowtail Festival**
 Our heroes begin their tale in the town of Sandpoint during the lively Swallowtail Festival. The party consists of:
 
