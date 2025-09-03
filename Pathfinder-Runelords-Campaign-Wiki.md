@@ -286,7 +286,13 @@ This manor is the smallest of the four noble houses overlooking Sandpoint, yet t
 Living within the largest manor, the Deverins have traditionally held leadership roles in Sandpoint. Old Amos Deverin served as the town’s first mayor for 23 years, and his son Fenchus served as its second. Both Deverins perished after unfortunate accidents (Amos was trampled by a runaway horse on Festival street and Fenchus was killed by a snakebite while on a boar hunt), leaving Amos’s youngest daughter as the heir to the family fortune and a likely candidate for mayor. Kendra Deverin (NG female human aristocrat 4/expert 3) didn’t initially want the job, but after she was nominated for the role by her close friend Casp Avertin, she won the election by a landslide, something her primary opponent in the election, Titus Scarnetti, has never quite come to terms with. For some time there was talk of her and Casp becoming wife and husband, but Casp’s death at Chopper’s hands cut that short. Kendra’s recovered now from the shock, but has put aside all interest in romance for politics. She shares this manor with her brother’s rather large family, and although her sister-in-law Vana constantly complains about needing even more space and luxuries, Kendra has done a saintly job so far in keeping her temper under control.
 
 ## World Lore
-Lorem Ipsum
+### Description of Sandpoint
+#### Sandpoint Climate
+### History of Sandpoint
+#### The Late Unpleasantness
+### The Calendar of Golarion
+#### Days of the Week
+
 
 ## NPCs
 ### Vesh
