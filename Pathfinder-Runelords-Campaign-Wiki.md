@@ -79,7 +79,7 @@ This time we start with Hazel and Tsuto in a row boat, awkwardly paddling along 
 
 While they are able to punch and strike the birds fairly easily, there are close to almost a thousand corpse birds in this swarm which surrounds them like a tornado of rotten feathers, when another arrives.
 
-Looking like Alucard, he releases a ray of empowering sunlight that reduces the birds to ash.  He introduces himself as [[Allans Zartakov]], a cleric of Sarenrae, who was journeying out here to visit the new church when he noticed the presence of these undead.  Tsuto, not one for subtly, decides he's going to go ahead and kill this priest right there and now so he can't interfere with their plans.
+Looking like Alucard, he releases a ray of empowering sunlight that reduces the birds to ash.  He introduces himself as Allans Zartakov, a cleric of Sarenrae, who was journeying out here to visit the new church when he noticed the presence of these undead.  Tsuto, not one for subtly, decides he's going to go ahead and kill this priest right there and now so he can't interfere with their plans.
 
 He gets his shit kicked in.
 
