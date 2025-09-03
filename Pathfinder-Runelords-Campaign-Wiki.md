@@ -374,13 +374,13 @@ Winter Solstice – Quiet reflection during the year’s darkest point.
 31 Kuthona – First Night: Torches, lanterns, bonfires, and songs welcoming the new year.
 
 #### Days of the Week
-* Moonday – Work begins, moonlit prayers to Desna.
-* Toilday – Full work day.
-* Wealday – Midweek markets and gatherings.
-* Oathday – Formal meetings, court, temple vows.
-* Fireday – End-of-week trade and celebrations.
-* Starday – Main market day.
-* Sunday – Day of rest and Cathedral services.
+Moonday – Work begins, moonlit prayers to Desna.<br>
+Toilday – Full work day.<br>
+Wealday – Midweek markets and gatherings.<br>
+Oathday – Formal meetings, court, temple vows.<br>
+Fireday – End-of-week trade and celebrations.<br>
+Starday – Main market day.<br>
+Sunday – Day of rest and Cathedral services.
 
 ## NPCs
 ### Vesh
