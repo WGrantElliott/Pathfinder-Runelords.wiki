@@ -287,12 +287,100 @@ Living within the largest manor, the Deverins have traditionally held leadership
 
 ## World Lore
 ### Description of Sandpoint
-#### Sandpoint Climate
-### History of Sandpoint
-#### The Late Unpleasantness
-### The Calendar of Golarion
-#### Days of the Week
+There were always pockets of civilization along the Lost Coast in the land of Varisia. Traditional Varisian camp sites could be found in nearly every gulch and hollow along the cliff-lined reaches, and lonely houses sat upon bluffs now and then - domiciles for eccentrics or the rich who sought a bit of peace far from the bustle of Varisia’s capital city of Magnimar's streets. Roadside inns graced the Lost Coast road every 24 miles or so, placed by virtue of the distance most travelers could walk given a day's travel. Low stone shrines to Desna, goddess of wanderers and patron of the Varisians, gave further opportunities for shelter should one of the all-too-common rainstorms catch travelers unaware. Given time, any of these seeds of civilization could have bloomed into a full-grown town, or even a city. It's happened once already, along the shores of a natural harbor nestled among the cliffs some 50 miles to the northeast - Magnimar. What was once a larger-than-normal Varisian camp site in the shadow of an ancient ruined tower had become the Lost Coast's largest town: Sandpoint, the Light of the Lost Coast
 
+As one approached the town of Sandpoint, the footprint of civilization upon the Lost Coast became more clear. Farmlands in the outlying moors and river valleys grew more numerous, and the blue-green waters of the Varisian Gulf born more and more fishing vessels upon the waves. Passage over creeks and rivers was more often accomplished by wooden bridge than ford, and the Lost Coast Road itself had grown wider and better kept. Sight of Sandpoint from either approach (south or east) was kept hidden by the large up thrust limestone pavements known as the Devil's Platter and the arc of the rocky outcroppings and lightly forested hilltops that rise up just east of town, but as the final bend in the road was rounded, Sandpoint's smoking chimneys and bustling streets would greet the traveler with open arms and the promise of warm beds, a welcome sight indeed for those who had spent the last few days alone on the Lost Coast Road.
+
+From the south, entrance to Sandpoint was governed by a wooden bridge, while from the north a low stone wall gave the town a bit of protection. Here, the Lost Coast Road passed through a stone gatehouse that was generally watched by one or two guards; the southern bridge was typically unattended. Aside from the occasional goblin raid, the citizens of Sandpoint have traditionally had little cause to worry about invasion or banditry - the region simply wasn't populated enough to make theft a lucrative business. Hanging from a bent nail at both the gatehouse and the southern bridge was a sign and a mirror-painted on each sign was the message: "Welcome to Sandpoint! Please stop to see yourself as we see you!"
+
+#### Sandpoint Climate
+Sandpoint and its hinterlands experience only moderate seasonal temperature swings—it rarely snows in winter, and it rarely rises above 90 degrees  in the summer. Fog is a common occurrence in the morning and evening alike, ranging from faint gauzy wisps to overwhelming mists that obscure vision entirely beyond 10 feet.
+
+### History of Sandpoint
+Sandpoint is not that old of a town, though it is fast growing.  Founded forty-two years ago, settlers from the southern nation of Cheliax have come to Varisia. The city of Magnimar was settled by colonists dissatisfied with the strong reliance on Chelish support in Eastern Varisia, and before long the need for additional farmland grew apparent. To the south, the sloppy expanse of the Mushfens made farming difficult, so the settlers turned their eyes north along the Lost Coast. For much of its length, the coast offered little shelter, with one exception—a perfect cove about 50 miles away from Magnimar. A cove overlooked by a curious stone ruin.
+
+The foundation of a new town is not a matter to be taken lightly, nor one to be funded by a single investor. Four powerful families from Magnimar had designs on the region, and rather than work against each other, they consolidated their efforts and formed the Sandpoint Mercantile League. These four families—the Kaijitsus (glassmakers), the Valdemars (shipbuilders), the Scarnettis (loggers), and the Deverins (farmers and brewers)—sailed north to claim their land after securing the rights from Magnimar. Yet when they arrived in the spring of 4666 ar, they found the place already settled by a large tribe of Varisians. 
+Refusing to be set back, the Sandpoint Mercantile League began a series of talks with the Varisians, promising them an important place in the new township. Unfortunately, after a week of talks that seemed to be going nowhere, an impatient man named Alamon Scarnetti took matters into his own hands. Rounding up a group of his brothers and cousins, the Scarnettis mounted a murderous raid on the Varisian camp, intent on killing them all and leaving evidence to blame local goblins for the deed. Yet the Scarnettis, too drunk and overconfident, managed to kill only five Varisians before they were themselves forced to flee, leaving behind three of their own.
+
+The Sandpoint Mercantile League fled back to Magnimar, and in the months to follow were embroiled in the repercussions of Alamon’s assault. Magnimar’s Varisian Council demanded punishment for all four families, but the High Court arbitrated a peace between them, in no small thanks to the remarkable diplomatic skills of a young bard and member of one of the families accused—Almah Deverin. Not only did she manage to assuage the Varisians’ call for blood payment, she also managed to salvage the plans for Sandpoint by promising not only to incorporate the worship of Desna into the new town’s cathedral, but also to pay the Varisian Council a generous share of any profits made by Sandpoint businesses over the course of the next 40 years. One year later, the Sandpoint Mercantile League began construction on several buildings with the full cooperation of the Varisian people. In the years since Sandpoint’s foundation, the settlement has flourished. Although the initial term of the compact with the Varisian Council has passed, Sandpoint’s government has elected to extend the compact another 20 years, much to the consternation of a few locals. 
+Today, Sandpoint is a thriving community. Many industries, including fishing, lumber, farming, hunting, brewing, shipbuilding, tanning, and glassmaking, have boomed, luring skilled laborers from as far as Korvosa and Riddleport to relocate here. Yet Sandpoint’s location on the Lost Coast has also recently drawn settlers of another bent. As explorers and adventurers begin to piece together the fragments of ancient Thassilon’s influence over the region so long ago, Varisia’s Thassilonian ruins have acted as a magnet for such lore-seekers. The Old Light is no exception, and a few of Sandpoint’s recent arrivals are more interested in this ruin than anything else.
+
+Throughout its history, Sandpoint has been thankfully free of major disasters. Every winter brings its share of strong storms, yet the natural harbor, sandbars, and cliffs do a remarkable job of blunting the force of wind and wave, leaving the town relatively unscathed. Elders in town spin yarns of a few really big storms, but apart from the town’s somewhat rocky beginning with the Varisians, only two events have really qualified as disasters: the Chopper and the Sandpoint Fire. These two events, occurring in such close and recent proximity as they have, are generally lumped together as the “Late Unpleasantness,” even though the incidents didn’t have any obvious links. Natives of Sandpoint are reluctant to talk about either event, preferring to look ahead to brighter times.
+
+#### The Late Unpleasantness
+When Jervis Stoot made clear his intentions to build a home on the then-nameless tidal island just north of the Old Light, many worried that he’d break his neck climbing up and down the isle’s cliffs. Jervis had already garnered something of a reputation for eccentricity when he began his one-man crusade to carve depictions of birds on every building in town. Stoot never made a carving without securing permission, but his incredible skill at woodcarving made it a given that, if Stoot picked your building as the site of his latest project, you seized the opportunity. “Sporting a Stoot” soon grew to be something of a bragging point, and Jervis eventually extended his gift to include ships and carriages. Those who asked or tried to pay him for his skill were rebuffed—Stoot told them, “There ain’t no birds in that wood for me t’set free,” and went on his way, often wandering the streets for days before noticing a hidden bird in a fence post, lintel, steeple, or doorframe, which he’d then secure permission to “release” with his trusty hatchets and carving knives.
+
+Stoot’s excuse for wanting to move onto the isle seemed innocent enough. The place was a haven for local birdlife, and his claim of “wantin’ ta be with th’ birds” seemed to make sense—so much so, in fact, that the guild of carpenters (with whom Stoot had maintained a friendly competition for several years) volunteered to build a staircase, free of charge, along the southern cliff face so that Stoot could come and go from his new home without risking life and limb. For 15 years, Stoot lived on the island. His trips into town grew less and less frequent, making it something of an event when he chose a building to host a new Stoot.
+Sandpoint was no stranger to crime, or even to murder. Once or twice in a year, passions flared, robberies went bad, jealousy grew too much to bear, or one too many drinks were drunk, and someone would end up dead. But when bodies began to mount in late 4702 ar, the town initially had no idea how to react. Sandpoint’s sheriff at the time was a no-nonsense man named Casp Avertin, a retired city watch officer from Magnimar. Yet even he was ill-prepared for the murderer who came to be known as Chopper. Over the course of one long month, it seemed that every day brought a new victim to light. Each was found in the same terrible state: body bearing deep cuts to the neck and torso, hands and feet severed and stacked nearby, and the eyes and tongue missing entirely, having been plucked crudely from each head.
+
+Over the course of that terrible month, Chopper claimed 25 victims. His uncanny knack at eluding traps and pursuit quickly wore on the town guard, taking a toll on Sheriff Avertin in particular, who increasingly took to drinking. In any event, Sheriff Avertin himself became Chopper’s last victim, slain upon catching the murderer in a narrow lane—known now as Chopper’s Alley—as he was mutilating his latest victim. In the battle that followed, Avertin landed a telling blow against the killer. When Belor Hemlock, then merely a town guard, found both bodies (Avertin’s and the penultimate victim) several minutes later, he rallied the guards and they were able to follow the killer’s bloody trail.
+The trail led straight to the stairs of Stoot’s Rock.
+
+At first, the town guard refused to believe the implications, and feared that Chopper had come to claim poor Jervis Stoot as his 26th victim. Yet what the guards found in the modest home atop the isle and in the larger complex of rooms that had been carved into the bedrock below left no room for doubt. Jervis Stoot and Chopper were one and the same, and the eyes and tongues of all 25 victims were found upon a horrific altar to a vile demon lord of winged creatures and temptation whose name none dared speak aloud. Stoot himself was found dead at the base of the altar, having plucked his own eyes and tongue loose in a final offering. The guards collapsed the entrance to the lower chambers, burned Stoot’s house, tore down the stairs, and did their best to forget. Stoot himself was burned on the beach in a pyre, his ashes blessed and then scattered in an attempt to stave off an unholy return of his evil spirit. 
+
+But as fate would have it, the people of Sandpoint would soon have a new tragedy to bear, one that almost eclipsed Chopper’s rampage. A month after the murderer was slain, a terrible fire struck Sandpoint. The fire started in the Sandpoint Chapel and spread quickly. As the town rallied to save the church, the inferno expanded, consuming the North Coast Stables, the White Deer Inn, and three homes. In the end, the church burnt to the ground, leaving the town’s beloved priest Ezakien Tobyn and his beautiful adopted daughter Nualia dead. 
+
+All that remains today of the once-loved Stoot carvings are ragged scars on buildings and figureheads where owners used hatchets to remove what had become a haunting reminder of the wolf in the fold. The homes and businesses ravaged by the fire have been reconstructed, and the Sandpoint Chapel has finally been rebuilt as well. With the consecration of this new cathedral, Sandpoint hopes to finally put the dark times of the Late Unpleasantness in the past.
+
+### Calendar of Golarion
+Abadius (January) – Deep Winter
+1 Abadius – New Year’s Day: Families share hot meals, toast the year ahead, and make offerings at the Cathedral.
+
+Calistril (February) – Late Winter
+Snow in the mountains, rain along the coast.
+No major festivals; a popular month for weddings.
+
+Pharast (March) – Blooming Month
+First flowers and planting season.
+Spring Equinox – Day and night are equal. Fields blessed, garlands made from first blooms.
+
+Gozran (April) – Winds Month
+Storms and strong sea breezes.
+22 Gozran – Gozreh’s Holy Day: Offer shells, bread, or flowers to the waves or gardens.
+Magnimar’s Radiant Festival often sends traders and performers through Sandpoint.
+
+Desnus (May) – Dreamers’ Month
+Dedicated to Desna. Warm days, clear nights.
+Founders’ Festival (early Desnus) – Boat races, storytelling, and a feast in the square.
+Lantern processions and stargazing in Desna’s honor.
+
+Sarenith (June) – Sun Month
+Dedicated to Sarenrae. Longest days of the year.
+21 Sarenith – Sunwrought Festival (Summer Solstice): Bonfires on the beach, all-night dancing, and dawn blessings.
+Erastus (July) – High Summer
+Crops thrive, hunters enjoy plentiful game.
+Erastil’s Feast – Archery contests and communal hunts, ending in a large roast.
+
+Arodus (August) – Waning Month
+Summer fades, autumn storms begin.
+Traveling troupes from Magnimar bring shows and exotic goods.
+
+Rova (September) – Hunting Month
+Cool mornings, good hunting weather.
+22 Rova – Swallowtail Festival (Autumnal Equinox): Sandpoint’s largest event. Speeches, free food from taverns, games, music, and the release of a thousand swallowtail butterflies.
+YOU ARE HERE → 25 Rova: Three days after the festival. Town is lively, markets are busy, mornings foggy.
+
+Lamashan (October) – Darkening Month
+Storms worsen; farmers and fishermen rush to finish work.
+Goblin Squash Stomp – Pumpkins painted like goblins are stomped, smashed, or thrown. Served with spiced cider and root-vegetable stew.
+
+Neth (November) – Spirits’ Month
+Time to honor the dead.
+Remembrance Moon – Candlelight vigils, grave visits, offerings of food and flowers.
+
+Kuthona (December) – Deep Winter
+Shortest days, longest nights.
+Winter Solstice – Quiet reflection during the year’s darkest point.
+31 Kuthona – First Night: Torches, lanterns, bonfires, and songs welcoming the new year.
+
+#### Days of the Week
+Moonday – Work begins, moonlit prayers to Desna.
+Toilday – Full work day.
+Wealday – Midweek markets and gatherings.
+Oathday – Formal meetings, court, temple vows.
+Fireday – End-of-week trade and celebrations.
+Starday – Main market day.
+Sunday – Day of rest and Cathedral services.
 
 ## NPCs
 ### Vesh
