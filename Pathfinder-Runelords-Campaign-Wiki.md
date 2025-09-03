@@ -62,11 +62,11 @@ Despite the unpleasant scene, the party and patrons do their best to enjoy the n
 The next morning, Sheriff Belor Hemlock sends word, requesting a meeting between the party and a local ranger to discuss the growing goblin threat.
 
 ### **Session Three: The Glassworks**
-The party starts off going to the church, where they see the finishing touches being done on the statues and other such woodwork in the church being put up.  Not far away, Sheriff Hemlock and the ranger [[Shalelu Andosana]].  She tells them that the five goblin tribes local to the area have started working together for some reason, at least as far as attacking Sandpoint together.  She plans to go check out some of the other goblin locations where they're known to live, like Shank’s Wood, Brinestump, Mosswood, or Devil’s Platter.  Hemlock himself plans to head to Magnimar soon to request reinforcements, and asks the party if they'll stay around the town to act as reinforcements in case something happens before he's back.
+The party starts off going to the church, where they see the finishing touches being done on the statues and other such woodwork in the church being put up.  Not far away, Sheriff Hemlock and the ranger Shalelu Andosana.  She tells them that the five goblin tribes local to the area have started working together for some reason, at least as far as attacking Sandpoint together.  She plans to go check out some of the other goblin locations where they're known to live, like Shank’s Wood, Brinestump, Mosswood, or Devil’s Platter.  Hemlock himself plans to head to Magnimar soon to request reinforcements, and asks the party if they'll stay around the town to act as reinforcements in case something happens before he's back.
 
 For the rest of the day, not much really happens.  The next morning however, when the party is meeting with Aldern for breakfast at the Rusty Dragon, one of Ameiko's employees talks to them.
 
-Her name is [[Bethana Corwin]], and she informs them her employer has gone missing, handing them a note from Ameiko's brother Tsuto, requesting she meet him the night before.  Ameiko never came back.
+Her name is Bethana Corwin, and she informs them her employer has gone missing, handing them a note from Ameiko's brother Tsuto, requesting she meet him the night before.  Ameiko never came back.
 
 So, with the potential danger in mind, they head out to the Glassworks to see if they're there.  While the doors are locked and all the windows covered on the inside, there is smoke coming from the chimneys, but they hear voices inside, and Vesh, climbing onto the roof, finds himself looking down on goblins from the glass panels up there.  Alerting the group, they move around to one of the side doors, and break in.
 
@@ -75,7 +75,7 @@ Easily slaughtering all the goblins except one, they discover that all the staff
 He was confused to see Hazel there, Hazel was confused as well, but after he insisted Ameiko was alright and showed her to Hazel, and mentioned he was there working for Nualia, he offered to take her to see her, which she agreed.  They went down a smugglers tunnel and through a door, which Tsuto then sealed, leaving Vesh trapped in the tunnel unable to figure out where Hazel went.
 
 ### **Session Four: Revelations**
-This time we start with Hazel and Tsuto in a row boat, awkwardly paddling along the coast, heading to the [[Nettlewood]].  Tsuto and her don't really talk to much, until they finally land.  Tsuto says they have to travel on foot, since the shore near the camp is unsafe.  Traveling into the woods doesn't take to long, though they quickly notice the smell of decay and lots of birds like ravens, crows, vultures in the trees around them.  Which of course leads to them getting attacked by what's known as a Carrionstorm.
+This time we start with Hazel and Tsuto in a row boat, awkwardly paddling along the coast, heading to the Nettlewood.  Tsuto and her don't really talk to much, until they finally land.  Tsuto says they have to travel on foot, since the shore near the camp is unsafe.  Traveling into the woods doesn't take to long, though they quickly notice the smell of decay and lots of birds like ravens, crows, vultures in the trees around them.  Which of course leads to them getting attacked by what's known as a Carrionstorm.
 
 While they are able to punch and strike the birds fairly easily, there are close to almost a thousand corpse birds in this swarm which surrounds them like a tornado of rotten feathers, when another arrives.
 
