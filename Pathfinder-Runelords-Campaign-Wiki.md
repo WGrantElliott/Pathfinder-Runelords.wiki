@@ -1,7 +1,7 @@
 # A Collection of Sandpoint Documents and Information to Search
 This is a collection of the documents we've been provided as well as the summaries of each session. Each entry can be found on the list below.
 
-Pages in the Wiki:
+## Pages in the Wiki:
 - [[Pathfinder Runelords Campaign Wiki| Pathfinder Runelords Campaign Wiki]]
     - [[Quest Diary | Pathfinder Runelords Campaign Wiki#Quest-Diary]]
         - [[Session One: Swallowtail Festival | Pathfinder Runelords Campaign Wiki#Session-One-Swallowtail-Festival]]
