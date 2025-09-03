@@ -1,5 +1,5 @@
 # A Collection of Sandpoint Documents and Information to Search On
-This is a collection of the documents we've been provided as well as the summaries of each session. Each enty can be found on the side to the right, you might need to click on the arrow next to "1 Pathfinder Runelords Campaign Wiki" so you can see the rest of the pages.
+This is a collection of the documents we've been provided as well as the summaries of each session. Each entry can be found on the list below.
 
 Pages in the Wiki:
 - [[Pathfinder Runelords Campaign Wiki| Pathfinder Runelords Campaign Wiki]]
