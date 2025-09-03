@@ -2,11 +2,11 @@
 This is a collection of the documents we've been provided as well as the summaries of each session. Each enty can be found on the side to the right, you might need to click on the arrow next to "1 Pathfinder Runelords Campaign Wiki" so you can see the rest of the pages.
 
 Pages in the Wiki:
-* Pathfinder Runelords Campaign Wiki
-* Quest Diary
-* Sandpoint at a Glance
-* NPCs
-* Nualia's Journal
+- [[Pathfinder Runelords Campaign Wiki| Pathfinder Runelords Campaign Wiki]]
+- [[Quest Diary | Pathfinder Runelords Campaign Wiki#Quest-Diary]]
+- [[Sandpoint at a Glace | Pathfinder Runelords Campaign Wiki#Sandpoint-at-a-Glance]]
+- [[NPCs | Pathfinder Runelords Campaign Wiki#NPCs]]
+- [[Nualias Journal | Pathfinder Runelords Campaign Wiki#Nualias-Journal]]
 
 ## Quest Diary
 ### **Session One: Swallowtail Festival**
