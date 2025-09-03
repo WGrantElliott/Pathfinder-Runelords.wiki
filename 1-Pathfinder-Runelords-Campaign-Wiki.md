@@ -8,7 +8,6 @@ Pages in the Wiki:
 * NPCs
 * Nualia's Journal
 
-## <div id="Diary">Quest Diary</div>
 ## Quest Diary
 ### **Session One: Swallowtail Festival**
 Our heroes begin their tale in the town of Sandpoint during the lively Swallowtail Festival. The party consists of:
