@@ -4,6 +4,7 @@ This is a collection of the documents we've been provided as well as the summari
 Pages in the Wiki:
 - [[Pathfinder Runelords Campaign Wiki| Pathfinder Runelords Campaign Wiki]]
     - [[Quest Diary | Pathfinder Runelords Campaign Wiki#Quest-Diary]]
+        - [[Session One: Swallowtail Festival | Pathfinder Runelords Campaign Wiki#Session-One:-Swallowtail-Festival]]
     - [[Sandpoint at a Glace | Pathfinder Runelords Campaign Wiki#Sandpoint-at-a-Glance]]
     - [[World Lore | Pathfinder Runelords Campaign Wiki#World-Lore]]
     - [[NPCs | Pathfinder Runelords Campaign Wiki#NPCs]]
