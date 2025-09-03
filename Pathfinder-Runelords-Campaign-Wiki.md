@@ -4,7 +4,7 @@ This is a collection of the documents we've been provided as well as the summari
 Pages in the Wiki:
 - [[Pathfinder Runelords Campaign Wiki| Pathfinder Runelords Campaign Wiki]]
     - [[Quest Diary | Pathfinder Runelords Campaign Wiki#Quest-Diary]]
-        - [[Session One: Swallowtail Festival | Pathfinder Runelords Campaign Wiki#Session One: Swallowtail Festival]]
+        - [[Session One: Swallowtail Festival | Pathfinder Runelords Campaign Wiki#Session-One-Swallowtail-Festival]]
         - [[Session Two: Local Heroes | Pathfinder Runelords Campaign Wiki#Session-Two:-Local-Heroes]]
         - [[Session Three: The Glassworks | Pathfinder Runelords Campaign Wiki#Session-Three:-The-Glassworks]]
         - [[Session Four: Revelations | Pathfinder Runelords Campaign Wiki#Session-Four:-Revelations]]
@@ -20,7 +20,7 @@ Pages in the Wiki:
     - [[Nualias Journal | Pathfinder Runelords Campaign Wiki#Nualias-Journal]]
 
 ## Quest Diary
-### **Session One: Swallowtail Festival**
+### **Session One Swallowtail Festival**
 Our heroes begin their tale in the town of Sandpoint during the lively Swallowtail Festival. The party consists of:
 
 Hazel, daughter of a local baker
